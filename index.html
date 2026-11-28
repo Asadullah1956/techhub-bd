@@ -1,440 +1,568 @@
+
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TechHub BD — Free Digital Tools & Online Resources</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --card-hover: #273549;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-2: #22c55e;
-      --border: #334155;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    }
+<title>TechHub BD - Free Online Digital Tools</title>
+<meta name="description" content="Use free online digital tools including password generator, word counter, text converter and URL encoder.">
+<meta name="theme-color" content="#080f20">
 
-    body {
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
+<style>
+:root {
+  --bg:#080f20;
+  --panel:#111c32;
+  --panel2:#172640;
+  --text:#f1f5ff;
+  --muted:#a5b4cc;
+  --blue:#38bdf8;
+  --green:#34d399;
+  --border:#263752;
+}
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
-    header {
-      background: rgba(15, 23, 42, 0.92);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(8px);
-    }
+html { scroll-behavior:smooth; }
 
-    .nav {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 14px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
+body {
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial, sans-serif;
+  line-height:1.6;
+}
 
-    .logo {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--accent);
-    }
+a {
+  text-decoration:none;
+  color:inherit;
+}
 
-    .nav-links {
-      display: flex;
-      gap: 16px;
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
+header {
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#080f20f2;
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(12px);
+}
 
-    .nav-links a:hover {
-      color: var(--text);
-    }
+.nav {
+  max-width:1150px;
+  margin:auto;
+  padding:16px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
 
-    .ad-box {
-      max-width: 1120px;
-      margin: 16px auto;
-      padding: 12px;
-      background: #131c31;
-      border: 1px dashed var(--border);
-      border-radius: 10px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      min-height: 70px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-    }
+.logo {
+  font-size:23px;
+  font-weight:800;
+  color:var(--blue);
+}
 
-    .hero {
-      max-width: 1120px;
-      margin: 12px auto 24px;
-      padding: 28px 20px;
-      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      text-align: center;
-    }
+.nav-links {
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  color:var(--muted);
+  font-size:14px;
+}
 
-    .hero h1 {
-      font-size: clamp(1.5rem, 3vw, 2.2rem);
-      margin-bottom: 10px;
-    }
+.nav-links a:hover { color:var(--blue); }
 
-    .hero p {
-      color: var(--muted);
-      max-width: 680px;
-      margin: 0 auto 18px;
-    }
+.hero {
+  max-width:1100px;
+  margin:35px auto;
+  padding:65px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#142c4d,#10213b,#11172c);
+  border:1px solid var(--border);
+  border-radius:22px;
+}
 
-    .btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      cursor: pointer;
-      border: none;
-      transition: 0.2s ease;
-    }
+.tag {
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:30px;
+  background:#123453;
+  color:var(--blue);
+  font-size:13px;
+  margin-bottom:18px;
+}
 
-    .btn-primary {
-      background: var(--accent);
-      color: #082f49;
-    }
+.hero h1 {
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.2;
+  margin-bottom:18px;
+}
 
-    .btn-primary:hover {
-      opacity: 0.9;
-    }
+.hero h1 span { color:var(--blue); }
 
-    .btn-green {
-      background: var(--accent-2);
-      color: #052e16;
-    }
+.hero p {
+  max-width:650px;
+  margin:auto;
+  color:var(--muted);
+  font-size:16px;
+}
 
-    .container {
-      max-width: 1120px;
-      margin: 0 auto 36px;
-      padding: 0 18px;
-      display: grid;
-      grid-template-columns: 1fr 300px;
-      gap: 22px;
-    }
+.btn {
+  display:inline-block;
+  border:none;
+  padding:11px 18px;
+  border-radius:9px;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:12px;
+}
 
-    @media (max-width: 880px) {
-      .container {
-        grid-template-columns: 1fr;
-      }
-    }
+.primary {
+  background:var(--blue);
+  color:#062039;
+}
 
-    .section-title {
-      font-size: 1.25rem;
-      margin-bottom: 14px;
-      border-left: 4px solid var(--accent);
-      padding-left: 10px;
-    }
+.green {
+  background:var(--green);
+  color:#052c20;
+}
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-      margin-bottom: 28px;
-    }
+.secondary {
+  background:#263752;
+  color:white;
+}
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-      transition: 0.2s ease;
-    }
+.container {
+  max-width:1100px;
+  padding:0 20px;
+  margin:35px auto;
+}
 
-    .card:hover {
-      background: var(--card-hover);
-    }
+.ad-box {
+  max-width:1100px;
+  min-height:90px;
+  margin:25px auto;
+  padding:15px;
+  border:1px dashed #40516c;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+}
 
-    .card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
+.section-title {
+  font-size:25px;
+  margin-bottom:20px;
+  border-left:4px solid var(--blue);
+  padding-left:12px;
+}
 
-    .card p {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-bottom: 12px;
-    }
+.tool-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:18px;
+}
 
-    input, select {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #0f172a;
-      color: var(--text);
-      margin-bottom: 10px;
-      font-size: 0.95rem;
-    }
+.card {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:22px;
+  transition:.2s;
+}
 
-    .result-box {
-      background: #0b1220;
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      word-break: break-all;
-      color: #bae6fd;
-      margin-top: 8px;
-    }
+.card:hover {
+  transform:translateY(-3px);
+  border-color:var(--blue);
+}
 
-    aside .card {
-      margin-bottom: 18px;
-    }
+.card h3 {
+  font-size:19px;
+  margin-bottom:8px;
+}
 
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.8);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 100;
-    }
+.card p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:16px;
+}
 
-    .modal {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      max-width: 440px;
-      width: 100%;
-      padding: 22px;
-      text-align: center;
-    }
+input, textarea, select {
+  display:block;
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  background:#080f20;
+  color:white;
+  border:1px solid var(--border);
+  border-radius:9px;
+  font-size:15px;
+  outline:none;
+}
 
-    .modal h3 {
-      margin-bottom: 8px;
-    }
+textarea {
+  min-height:110px;
+  resize:vertical;
+}
 
-    .modal p {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin-bottom: 14px;
-    }
+input:focus, textarea:focus, select:focus {
+  border-color:var(--blue);
+}
 
-    .countdown {
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin: 10px 0 14px;
-    }
+.result {
+  background:#080f20;
+  padding:12px;
+  border-radius:9px;
+  border:1px solid var(--border);
+  margin-top:12px;
+  overflow-wrap:anywhere;
+  color:var(--green);
+  min-height:42px;
+}
 
-    .modal-actions {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
+.small-note {
+  color:var(--muted);
+  font-size:12px;
+  margin-top:8px;
+}
 
-    .btn-ghost {
-      background: #334155;
-      color: var(--text);
-    }
+.resource-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
+}
 
-    footer {
-      border-top: 1px solid var(--border);
-      text-align: center;
-      padding: 20px;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-  </style>
+.resource-icon {
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.guide-list {
+  display:grid;
+  gap:12px;
+}
+
+.guide {
+  padding:17px;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+footer {
+  margin-top:60px;
+  border-top:1px solid var(--border);
+  padding:30px 15px;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+}
+
+footer strong { color:var(--blue); }
+
+@media(max-width:600px) {
+  .nav {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .nav-links {
+    gap:13px;
+    font-size:13px;
+  }
+  .hero {
+    margin:20px 12px;
+    padding:45px 16px;
+  }
+  .container { padding:0 13px; }
+  .section-title { font-size:21px; }
+  .card { padding:17px; }
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <div class="nav">
-      <a href="#" class="logo">⚡ TechHub BD</a>
-      <nav class="nav-links">
-        <a href="#tools">টুলস</a>
-        <a href="#downloads">রিসোর্স</a>
-        <a href="#guides">টিপস</a>
-      </nav>
+<header>
+  <div class="nav">
+    <a href="#" class="logo">⚡ TechHub BD</a>
+    <nav class="nav-links">
+      <a href="#tools">Tools</a>
+      <a href="#resources">Resources</a>
+      <a href="#guides">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="tag">🚀 FREE DIGITAL TOOLS</div>
+  <h1>Make Your Digital Work <span>Easy & Fast</span></h1>
+  <p>
+    Welcome to TechHub BD. Discover useful free online tools
+    for productivity, writing, security and digital work.
+  </p>
+  <a href="#tools" class="btn primary">Explore Free Tools →</a>
+</section>
+
+<!-- ADSTERRA TOP BANNER -->
+<div class="ad-box" id="ad-top">
+  Advertisement Space
+  <br>
+  Add your Adsterra Banner Code here
+</div>
+
+<main class="container">
+
+<section id="tools">
+  <h2 class="section-title">🛠 Free Online Tools</h2>
+
+  <div class="tool-grid">
+
+    <!-- PASSWORD GENERATOR -->
+    <div class="card">
+      <h3>🔐 Password Generator</h3>
+      <p>Create a random strong password.</p>
+
+      <label for="passLength">Password Length</label>
+      <select id="passLength">
+        <option value="10">10 Characters</option>
+        <option value="14" selected>14 Characters</option>
+        <option value="20">20 Characters</option>
+        <option value="32">32 Characters</option>
+      </select>
+
+      <button class="btn primary" onclick="generatePassword()">
+        Generate Password
+      </button>
+
+      <div class="result" id="passOutput">
+        Your password will appear here.
+      </div>
+
+      <button class="btn secondary" onclick="copyPassword()">
+        Copy Password
+      </button>
     </div>
-  </header>
 
-  <!-- ADSTERRA TOP BANNER (728x90 / Responsive) -->
-  <div class="ad-box" id="ad-top-banner">
-    <span>ADSTERRA TOP BANNER SLOT — এখানে আপনার Banner Script বসান</span>
-  </div>
+    <!-- WORD COUNTER -->
+    <div class="card">
+      <h3>📝 Word & Character Counter</h3>
+      <p>Count words, characters and spaces in your text.</p>
 
-  <section class="hero">
-    <h1>ফ্রি ডিজিটাল টুলস ও অনলাইন রিসোর্স</h1>
-    <p>দ্রুত পাসওয়ার্ড তৈরি, টেক্সট কাউন্ট এবং দরকারি ডিজিটাল রিসোর্স ও চেকলিস্ট এক জায়গায়।</p>
-    <a href="#tools" class="btn btn-primary">টুলস ব্যবহার করুন</a>
-  </section>
+      <textarea id="wordInput" placeholder="Type or paste your text here..." oninput="countWords()"></textarea>
 
-  <div class="container">
-    <main>
-      <h2 class="section-title" id="tools">জনপ্রিয় ফ্রি টুলস</h2>
-
-      <div class="grid-2">
-        <!-- Tool 1: Password Generator -->
-        <div class="card">
-          <h3>🔐 Strong Password Generator</h3>
-          <p>নিরাপদ ও শক্তিশালী পাসওয়ার্ড তৈরি করুন।</p>
-          <select id="passLength">
-            <option value="10">১০ ক্যারেক্টার</option>
-            <option value="14" selected>১৪ ক্যারেক্টার</option>
-            <option value="20">২০ ক্যারেক্টার</option>
-          </select>
-          <button class="btn btn-primary" onclick="generatePassword()">পাসওয়ার্ড তৈরি করুন</button>
-          <div class="result-box" id="passOutput">পাসওয়ার্ড এখানে দেখাবে</div>
-        </div>
-
-        <!-- Tool 2: Word & Character Counter -->
-        <div class="card">
-          <h3>📝 Word & Character Counter</h3>
-          <p>লেখার শব্দ ও ক্যারেক্টার সংখ্যা দ্রুত হিসাব করুন।</p>
-          <input type="text" id="textInput" placeholder="এখানে কোনো লেখা লিখুন বা পেস্ট করুন..." oninput="countText()" />
-          <div class="result-box" id="textOutput">Words: 0 | Characters: 0</div>
-        </div>
-      </div>
-
-      <!-- ADSTERRA NATIVE BANNER SLOT -->
-      <div class="ad-box" id="ad-native-banner">
-        <span>ADSTERRA NATIVE BANNER SLOT — এখানে আপনার Native Banner Script বসান</span>
-      </div>
-
-      <h2 class="section-title" id="downloads">দরকারি রিসোর্স ও টেমপ্লেট</h2>
-      <div class="grid-2">
-        <div class="card">
-          <h3>🎨 Social Media Canva Kit</h3>
-          <p>ফেসবুক ও ইনস্টাগ্রাম পোস্টের জন্য কালার ও লেআউট গাইড প্যাক।</p>
-          <button class="btn btn-green" onclick="openDownloadModal('Social Media Canva Kit')">ডাউনলোড করুন</button>
-        </div>
-
-        <div class="card">
-          <h3>📊 Freelancing Starter Checklist</h3>
-          <p>অনলাইন প্রোফাইল ও ক্লায়েন্ট কাজের প্রস্তুতি চেকলিস্ট।</p>
-          <button class="btn btn-green" onclick="openDownloadModal('Freelancing Starter Checklist')">ডাউনলোড করুন</button>
-        </div>
-      </div>
-
-      <h2 class="section-title" id="guides">দ্রুত গাইড</h2>
-      <div class="card">
-        <h3>ভিজিটর এনগেজমেন্ট ও পেজ স্পিড</h3>
-        <p>হালকা ও দ্রুত লোড হওয়া ওয়েবসাইট ভিজিটর ধরে রাখতে সাহায্য করে। সঠিক জায়গায় ব্যানার, নেটিভ অ্যাড এবং ডাইরেক্ট লিংক রাখলে ব্যবহারকারীর অভিজ্ঞতা ঠিক রেখে আয় বাড়ানো সহজ হয়।</p>
-      </div>
-    </main>
-
-    <aside>
-      <!-- ADSTERRA SIDEBAR BANNER (300x250) -->
-      <div class="ad-box" id="ad-sidebar-banner">
-        <span>ADSTERRA 300x250 SLOT — সাইডবার অ্যাড কোড বসান</span>
-      </div>
-
-      <div class="card">
-        <h3>📌 দ্রুত নোট</h3>
-        <p>আপনার Adsterra ড্যাশবোর্ড থেকে প্রাপ্ত Banner, Native Banner, Social Bar এবং Direct Link কোডগুলো নির্ধারিত স্থানে বসিয়ে নিন।</p>
-      </div>
-    </aside>
-  </div>
-
-  <!-- Download Countdown Modal with Direct Link -->
-  <div class="modal-backdrop" id="downloadModal">
-    <div class="modal">
-      <h3 id="modalTitle">রিসোর্স ডাউনলোড</h3>
-      <p>আপনার রিসোর্স লিংক প্রস্তুত হচ্ছে। নিচের অ্যাড বা লিংক চেক করতে পারেন:</p>
-
-      <!-- ADSTERRA MODAL MINI BANNER -->
-      <div class="ad-box" id="ad-modal-banner">
-        <span>ADSTERRA MODAL BANNER SLOT</span>
-      </div>
-
-      <div class="countdown" id="countdownText">5 সেকেন্ড অপেক্ষা করুন...</div>
-
-      <div class="modal-actions">
-        <!-- YOUR_ADSTERRA_DIRECT_LINK_HERE এর জায়গায় আপনার Adsterra Direct Link বসান -->
-        <a id="directLinkBtn" href="YOUR_ADSTERRA_DIRECT_LINK_HERE" target="_blank" rel="noopener noreferrer" class="btn btn-green">
-          কন্টিনিউ / ডাউনলোড লিংক
-        </a>
-        <button class="btn btn-ghost" onclick="closeDownloadModal()">বন্ধ করুন</button>
+      <div class="result" id="wordResult">
+        Words: 0 | Characters: 0 | No spaces: 0
       </div>
     </div>
+
+    <!-- TEXT CONVERTER -->
+    <div class="card">
+      <h3>🔠 Text Case Converter</h3>
+      <p>Convert text into uppercase or lowercase.</p>
+
+      <textarea id="caseInput" placeholder="Enter your text..."></textarea>
+
+      <button class="btn primary" onclick="convertCase('upper')">
+        UPPERCASE
+      </button>
+
+      <button class="btn secondary" onclick="convertCase('lower')">
+        lowercase
+      </button>
+
+      <div class="result" id="caseResult">
+        Converted text will appear here.
+      </div>
+    </div>
+
+    <!-- URL ENCODER -->
+    <div class="card">
+      <h3>🔗 URL Encoder / Decoder</h3>
+      <p>Encode or decode a URL or text.</p>
+
+      <textarea id="urlInput" placeholder="Enter URL or text..."></textarea>
+
+      <button class="btn primary" onclick="processURL('encode')">
+        Encode
+      </button>
+
+      <button class="btn secondary" onclick="processURL('decode')">
+        Decode
+      </button>
+
+      <div class="result" id="urlResult">
+        Result will appear here.
+      </div>
+    </div>
+
   </div>
+</section>
 
-  <footer>
-    <p>© 2026 TechHub BD. All rights reserved.</p>
-  </footer>
+<!-- ADSTERRA NATIVE BANNER -->
+<div class="ad-box" id="ad-native">
+  Native Advertisement Space
+  <br>
+  Add your Adsterra Native Banner Code here
+</div>
 
-  <script>
-    function generatePassword() {
-      const len = parseInt(document.getElementById("passLength").value, 10);
-      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%^&*";
-      let pass = "";
-      for (let i = 0; i < len; i++) {
-        pass += chars.charAt(Math.floor(Math.random() * chars.length));
-      }
-      document.getElementById("passOutput").textContent = pass;
-    }
+<section id="resources">
+  <h2 class="section-title">📚 Digital Resources</h2>
 
-    function countText() {
-      const val = document.getElementById("textInput").value.trim();
-      const words = val ? val.split(/\s+/).length : 0;
-      const chars = document.getElementById("textInput").value.length;
-      document.getElementById("textOutput").textContent = `Words: ${words} | Characters: ${chars}`;
-    }
+  <div class="resource-grid">
 
-    let timerInterval = null;
+    <div class="card">
+      <div class="resource-icon">🎨</div>
+      <h3>Social Media Design Guide</h3>
+      <p>Learn useful tips for creating attractive social media designs.</p>
+      <a href="https://www.canva.com/learn/" target="_blank" rel="noopener noreferrer" class="btn green">
+        Explore Guide →
+      </a>
+    </div>
 
-    function openDownloadModal(itemName) {
-      document.getElementById("modalTitle").textContent = itemName;
-      document.getElementById("downloadModal").style.display = "flex";
+    <div class="card">
+      <div class="resource-icon">💻</div>
+      <h3>Freelancing Resources</h3>
+      <p>Explore learning materials and useful freelancing resources.</p>
+      <a href="https://www.fiverr.com/learn" target="_blank" rel="noopener noreferrer" class="btn green">
+        Explore Guide →
+      </a>
+    </div>
 
-      let seconds = 5;
-      const countdownEl = document.getElementById("countdownText");
-      countdownEl.textContent = `${seconds} সেকেন্ড অপেক্ষা করুন...`;
+    <div class="card">
+      <div class="resource-icon">📖</div>
+      <h3>Google Digital Skills</h3>
+      <p>Discover digital marketing and online learning resources.</p>
+      <a href="https://grow.google/" target="_blank" rel="noopener noreferrer" class="btn green">
+        Learn More →
+      </a>
+    </div>
 
-      clearInterval(timerInterval);
-      timerInterval = setInterval(() => {
-        seconds--;
-        if (seconds > 0) {
-          countdownEl.textContent = `${seconds} সেকেন্ড অপেক্ষা করুন...`;
-        } else {
-          clearInterval(timerInterval);
-          countdownEl.textContent = "লিংক প্রস্তুত! নিচের বাটনে ক্লিক করুন।";
-        }
-      }, 1000);
-    }
+  </div>
+</section>
 
-    function closeDownloadModal() {
-      clearInterval(timerInterval);
-      document.getElementById("downloadModal").style.display = "none";
-    }
-  </script>
+<section id="guides" style="margin-top:40px;">
+  <h2 class="section-title">💡 Helpful Digital Tips</h2>
 
-  <!-- ADSTERRA SOCIAL BAR / POPUNDER SCRIPT (</body> এর ঠিক আগে বসান) -->
+  <div class="guide-list">
+    <div class="guide">
+      <h3>🔒 Use Strong Passwords</h3>
+      <p>Use unique passwords for different accounts and never share them.</p>
+    </div>
+
+    <div class="guide">
+      <h3>⚡ Improve Productivity</h3>
+      <p>Use online tools to save time and simplify everyday digital tasks.</p>
+    </div>
+
+    <div class="guide">
+      <h3>🌐 Stay Safe Online</h3>
+      <p>Avoid suspicious links and protect your personal information.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ADSTERRA BOTTOM BANNER -->
+<div class="ad-box" id="ad-bottom">
+  Bottom Advertisement Space
+  <br>
+  Add your Adsterra Banner Code here
+</div>
+
+</main>
+
+<footer>
+  <p><strong>⚡ TechHub BD</strong></p>
+  <p>Free Digital Tools & Online Resources</p>
+  <p>© 2026 TechHub BD. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+// PASSWORD GENERATOR
+function generatePassword() {
+  const length = Number(document.getElementById("passLength").value);
+  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*";
+
+  const values = new Uint32Array(length);
+  crypto.getRandomValues(values);
+
+  let password = "";
+
+  for(let i = 0; i < length; i++) {
+    password += chars[values[i] % chars.length];
+  }
+
+  document.getElementById("passOutput").textContent = password;
+}
+
+// COPY PASSWORD
+async function copyPassword() {
+  const password = document.getElementById("passOutput").textContent;
+
+  if(!password || password.includes("appear")) {
+    alert("Generate a password first.");
+    return;
+  }
+
+  try {
+    await navigator.clipboard.writeText(password);
+    alert("Password copied!");
+  } catch(error) {
+    alert("Copy not supported. Please select and copy manually.");
+  }
+}
+
+// WORD COUNTER
+function countWords() {
+  const text = document.getElementById("wordInput").value;
+  const trimmed = text.trim();
+
+  const words = trimmed ? trimmed.split(/\s+/u).length : 0;
+  const chars = [...text].length;
+  const noSpaces = [...text.replace(/\s/g,"")].length;
+
+  document.getElementById("wordResult").textContent =
+    `Words: ${words} | Characters: ${chars} | No spaces: ${noSpaces}`;
+}
+
+// TEXT CASE CONVERTER
+function convertCase(type) {
+  const text = document.getElementById("caseInput").value;
+
+  const result = type === "upper"
+    ? text.toUpperCase()
+    : text.toLowerCase();
+
+  document.getElementById("caseResult").textContent =
+    result || "Please enter some text.";
+}
+
+// URL ENCODER / DECODER
+function processURL(type) {
+  const text = document.getElementById("urlInput").value;
+
+  try {
+    const result = type === "encode"
+      ? encodeURIComponent(text)
+      : decodeURIComponent(text);
+
+    document.getElementById("urlResult").textContent =
+      result || "Please enter some text.";
+  } catch(error) {
+    document.getElementById("urlResult").textContent =
+      "Invalid encoded text. Please check your input.";
+  }
+}
+
+</script>
+
 </body>
 </html>
