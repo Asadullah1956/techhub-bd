@@ -1,157 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Global Visa &amp; Jobs shares international job-search resources, work visa guides, country information and career advice.">
+  <meta name="keywords" content="international jobs, work visa guide, driver jobs, jobs in Europe, Italy jobs, Germany jobs, UK jobs">
+  <meta name="author" content="Global Visa &amp; Jobs">
+  <meta name="theme-color" content="#082b63">
+  <title>Global Visa &amp; Jobs | International Jobs & Work Visa Guides</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root{--navy:#082b63;--blue:#0d55a5;--red:#e32636;--gold:#ffc928;--ink:#17243a;--muted:#627087;--line:#dce5f0;--pale:#f3f7fc;--white:#fff;--shadow:0 12px 32px rgba(8,43,99,.09)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#f5f8fc;line-height:1.65}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,calc(100% - 32px));margin:auto}
+    .topbar{background:#061f49;color:#eaf2ff;font-size:13px}.topinner{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:8px 0;flex-wrap:wrap}.topgroup{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.topbar a:hover{color:var(--gold)}
+    .brandrow{background:#fff}.brandinner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0}.brand{display:flex;align-items:center;gap:13px}.brandmark{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#1685dc,#082b63);font-size:27px;box-shadow:0 5px 15px #0d55a533}.brandname{font-weight:800;font-size:clamp(23px,3vw,34px);letter-spacing:-1.2px;color:var(--navy);line-height:1.1}.brandname span{color:var(--red)}.tagline{font-size:12px;color:var(--muted);font-weight:600;margin-top:5px}.search{display:flex;max-width:370px;width:100%;border:1px solid #cbd8e8;border-radius:10px;overflow:hidden;background:#fff}.search input{min-width:0;flex:1;border:0;padding:12px;outline:0}.search button{border:0;background:var(--blue);color:#fff;padding:0 18px;cursor:pointer}
+    nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 5px 15px #061f4933}.navinner{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.navlink,.navbtn{padding:14px 15px;color:#fff;font-size:13px;font-weight:700;border:0;background:transparent;cursor:pointer}.navlink:hover,.navbtn:hover,.navlink.active{background:var(--red)}.menu-toggle{display:none;margin-left:auto;border:0;background:transparent;color:white;font-size:22px;padding:10px}
+    .hero{margin:24px auto 18px;border-radius:20px;overflow:hidden;position:relative;color:#fff;background:linear-gradient(100deg,#082b63 0%,#0b4c91 55%,#0b356e 100%);box-shadow:var(--shadow);min-height:350px;display:flex;align-items:center}.hero:after{content:"";position:absolute;right:-80px;top:-100px;width:460px;height:460px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff08}.hero-content{position:relative;z-index:2;padding:46px;max-width:720px}.eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff44;padding:6px 12px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.5px}.hero h1{font-size:clamp(32px,5vw,55px);line-height:1.12;letter-spacing:-1.8px;margin:18px 0 14px}.hero h1 span{color:var(--gold)}.hero p{color:#dceaff;max-width:610px;margin:0 0 24px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:9px;padding:12px 19px;font-weight:800;cursor:pointer;transition:.2s}.btn-primary{background:var(--gold);color:#15233a}.btn-primary:hover{background:#ffdc63;transform:translateY(-1px)}.btn-outline{border:1px solid #ffffff99;color:#fff;background:#ffffff0d}.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--navy)}.btn-red{background:var(--red);color:#fff}
+    .adslot{min-height:92px;background:#fff;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;margin:18px 0;color:#8190a5;font-size:12px;overflow-x:auto}.adslot strong{display:block;color:#64748b;font-size:13px}.section{margin:34px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:17px}.sectionhead h2{font-size:25px;line-height:1.2;color:var(--navy);margin:0}.sectionhead p{margin:5px 0 0;color:var(--muted);font-size:13px}.textlink{font-size:13px;color:var(--blue);font-weight:800}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #082b6308;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.cardvisual{height:120px;display:grid;place-items:center;color:#fff;font-size:42px;background:linear-gradient(135deg,#0d55a5,#082b63);position:relative}.cardvisual.italy{background:linear-gradient(135deg,#087d54,#0d553f)}.cardvisual.uk{background:linear-gradient(135deg,#a51d37,#4c1538)}.cardvisual.germany{background:linear-gradient(135deg,#b36a09,#50320b)}.cardvisual.tips{background:linear-gradient(135deg,#5143a8,#28205d)}.flaglabel{position:absolute;top:12px;left:12px;background:#ffffffed;color:var(--navy);font-size:11px;font-weight:800;padding:5px 9px;border-radius:20px}.cardbody{padding:17px;display:flex;flex-direction:column;flex:1}.cardbody h3{font-size:16px;line-height:1.35;margin:0 0 8px;color:#142b4d}.cardbody p{font-size:12px;color:var(--muted);margin:0 0 14px}.cardbody .btn{margin-top:auto;width:100%;padding:10px;font-size:12px}
+    .featuregrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}.feature{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 5px 18px #082b6308}.feature.dark{background:var(--navy);color:#fff}.feature h3{margin:0 0 9px;color:var(--navy);font-size:18px}.feature.dark h3{color:#fff}.feature p{font-size:13px;color:var(--muted);margin:0}.feature.dark p{color:#dceaff}.feature i{font-size:22px;color:var(--blue);margin-bottom:12px}.feature.dark i{color:var(--gold)}
+    .latest{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.latestitem{background:#fff;border:1px solid var(--line);padding:15px;border-radius:12px;display:flex;gap:12px}.latesticon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:10px;background:#eaf2fc;color:var(--blue);font-size:19px}.latestitem h3{font-size:13px;margin:0 0 4px;line-height:1.4}.latestitem p{font-size:11px;color:var(--muted);margin:0}
+    .newsletter{background:linear-gradient(110deg,#eaf2fc,#fff);border:1px solid #d4e2f2;border-radius:16px;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.newsletter h2{color:var(--navy);margin:0;font-size:21px}.newsletter p{margin:4px 0 0;color:var(--muted);font-size:13px}.newsletter form{display:flex;gap:8px;max-width:420px;width:100%}.newsletter input{min-width:0;flex:1;padding:11px;border:1px solid #cbd8e8;border-radius:8px}
+    footer{margin-top:45px;background:#061f49;color:#dceaff;padding:38px 0 18px}.footergrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:25px}.footerbrand{font-size:22px;font-weight:800;color:#fff}.footerbrand span{color:var(--gold)}footer h3{color:#fff;font-size:14px;margin:0 0 12px}footer p,footer a{font-size:12px;color:#c4d3e8}footer a{display:block;margin:7px 0}footer a:hover{color:var(--gold)}.copyright{border-top:1px solid #ffffff24;margin-top:25px;padding-top:15px;text-align:center;font-size:11px;color:#aebed2}
+    .page{display:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,38px);margin:25px auto;box-shadow:var(--shadow);min-height:420px}.page.active{display:block}.page h1{color:var(--navy);font-size:clamp(27px,4vw,38px);line-height:1.2;margin:12px 0}.page h2{font-size:21px;color:var(--navy);margin:25px 0 8px}.page p,.page li{color:#4c5c72;font-size:14px}.page ul{padding-left:22px}.page .back{border:0;background:#eaf2fc;color:var(--blue);padding:9px 13px;border-radius:8px;font-weight:700;cursor:pointer}.notice{background:#fff8e2;border-left:4px solid #e5a900;padding:14px;border-radius:7px;color:#634c0b;font-size:13px;margin:20px 0}.articlemeta{color:#7b899c;font-size:12px}.empty{display:none;padding:20px;background:#fff;border-radius:12px;color:var(--muted);text-align:center}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.featuregrid{grid-template-columns:1fr 1fr}.footergrid{grid-template-columns:1fr 1fr}.hero-content{padding:35px}.latest{grid-template-columns:1fr 1fr}}
+    @media(max-width:640px){.wrap{width:min(100% - 22px,1160px)}.topinner{justify-content:center}.brandinner{align-items:flex-start;flex-direction:column}.search{max-width:none}.menu-toggle{display:block}.navinner{display:none;flex-direction:column;align-items:stretch;padding:5px 0 12px}.navinner.open{display:flex}.navlink,.navbtn{text-align:left;padding:11px 13px}.hero{min-height:330px}.hero-content{padding:27px 22px}.hero h1{font-size:36px}.grid,.featuregrid,.latest,.footergrid{grid-template-columns:1fr}.sectionhead{align-items:flex-start;flex-direction:column}.newsletter{align-items:flex-start;flex-direction:column}.newsletter form{max-width:none}.page{padding:20px}.cardvisual{height:105px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap topinner">
+    <div class="topgroup"><span><i class="fa-regular fa-envelope"></i> Contact the website team</span><span><i class="fa-solid fa-globe"></i> International career information</span></div>
+    <div class="topgroup"><span>Follow global opportunities</span><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></div>
+  </div></div>
+  <header class="brandrow"><div class="wrap brandinner">
+    <a class="brand" href="#" onclick="showPage('home');return false">
+      <div class="brandmark"><i class="fa-solid fa-earth-americas"></i></div>
+      <div><div class="brandname">Global <span>Visa and Job</span></div><div class="tagline">DREAM ABROAD • WORK GLOBALLY • BUILD A BETTER FUTURE</div></div>
+    </a>
+    <form class="search" onsubmit="searchSite(event)"><input id="searchInput" type="search" placeholder="Search jobs, countries, visa guides..." aria-label="Search"><button aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button></form>
+  </div></header>
+  <nav><div class="wrap">
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open menu"><i class="fa-solid fa-bars"></i> Menu</button>
+    <div class="navinner" id="navMenu">
+      <button class="navlink active" data-page="home" onclick="showPage('home')"><i class="fa-solid fa-house"></i> Home</button>
+      <button class="navlink" data-page="jobs" onclick="showPage('jobs')">International Jobs</button>
+      <button class="navlink" data-page="visaguide" onclick="showPage('visaguide')">Visa Guides</button>
+      <button class="navlink" data-page="countries" onclick="showPage('countries')">Countries</button>
+      <button class="navlink" data-page="career" onclick="showPage('career')">Career Tips</button>
+      <button class="navlink" data-page="about" onclick="showPage('about')">About Us</button>
+      <button class="navlink" data-page="contact" onclick="showPage('contact')">Contact</button>
+    </div>
+  </div></nav>
 
-<title>TechHub BD - Free Online Digital Tools</title>
-<meta name="description" content="Use free online digital tools including password generator, word counter, text converter and URL encoder.">
-<meta name="theme-color" content="#080f20">
+  <main class="wrap">
+    <section id="home" class="view active">
+      <div class="hero">
+        <div class="hero-content">
+          <span class="eyebrow"><i class="fa-solid fa-compass"></i> YOUR INTERNATIONAL CAREER RESOURCE</span>
+          <h1>Find Your Next <span>Global Opportunity</span></h1>
+          <p>Explore international job-search resources, country-specific work visa information and practical career guidance — all in one place.</p>
+          <div class="actions"><button class="btn btn-primary" onclick="showPage('jobs')">Explore Job Guides <i class="fa-solid fa-arrow-right"></i></button><button class="btn btn-outline" onclick="showPage('visaguide')">Explore Visa Guides</button></div>
+        </div>
+      </div>
 
-<style>
-:root {
-  --bg:#080f20;
-  --panel:#111c32;
-  --panel2:#172640;
-  --text:#f1f5ff;
-  --muted:#a5b4cc;
-  --blue:#38bdf8;
-  --green:#34d399;
-  --border:#263752;
-}
+      <!-- Adsterra 728x90 Banner Ad -->
+      <div class="adslot">
+        <script>
+          atOptions = {
+            'key' : '78d687bbe14e8dbd580b7297caf504fa',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://bicea.org/22/78d687bbe14e8dbd580b7297caf504fa"></script>
+      </div>
 
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
+      <section class="section">
+        <div class="sectionhead"><div><h2><i class="fa-solid fa-briefcase"></i> Featured Job & Visa Guides</h2><p>Start with a country guide and check official requirements before applying.</p></div><button class="textlink" onclick="showPage('jobs')">View all guides <i class="fa-solid fa-arrow-right"></i></button></div>
+        <div class="grid" id="guideGrid">
+          <article class="card searchable" data-search="italy driver jobs work visa decreto flussi employment"><div class="cardvisual italy"><span class="flaglabel">ITALY</span><i class="fa-solid fa-truck-fast"></i></div><div class="cardbody"><h3>Driver Jobs in Italy: Work & Visa Guide</h3><p>Learn how to research employers, work authorization, driving licence rules and application documents.</p><button class="btn btn-blue" onclick="openArticle('italy')">Read Italy Guide <i class="fa-solid fa-arrow-right"></i></button></div></article>
+          <article class="card searchable" data-search="uk truck driver hgv jobs visa sponsorship rules"><div class="cardvisual uk"><span class="flaglabel">UNITED KINGDOM</span><i class="fa-solid fa-truck"></i></div><div class="cardbody"><h3>UK Truck Driver Jobs: Requirements</h3><p>Understand HGV licence categories, professional qualifications and how to check eligible visa routes.</p><button class="btn btn-blue" onclick="openArticle('uk')">Read UK Guide <i class="fa-solid fa-arrow-right"></i></button></div></article>
+          <article class="card searchable" data-search="germany logistics truck driver jobs work permit"><div class="cardvisual germany"><span class="flaglabel">GERMANY</span><i class="fa-solid fa-warehouse"></i></div><div class="cardbody"><h3>Driver & Logistics Jobs in Germany</h3><p>Explore job-search steps, qualification recognition, language expectations and work authorization.</p><button class="btn btn-blue" onclick="openArticle('germany')">Read Germany Guide <i class="fa-solid fa-arrow-right"></i></button></div></article>
+          <article class="card searchable" data-search="europass cv career tips job application scam safety"><div class="cardvisual tips"><span class="flaglabel">CAREER ADVICE</span><i class="fa-solid fa-file-circle-check"></i></div><div class="cardbody"><h3>Prepare Your CV & Avoid Job Scams</h3><p>Build a clear international CV and learn how to verify employers, recruiters and job offers.</p><button class="btn btn-blue" onclick="openArticle('tips')">Read Career Tips <i class="fa-solid fa-arrow-right"></i></button></div></article>
+        </div>
+        <div id="noResults" class="empty">No matching guides found. Try another search.</div>
+      </section>
 
-html { scroll-behavior:smooth; }
+      <!-- Adsterra Native Banner Ad -->
+      <div class="adslot">
+        <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/6a0bf738d9988f8cdc66a451b4c059f5"></script>
+        <div id="container-6a0bf738d9988f8cdc66a451b4c059f5"></div>
+      </div>
 
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial, sans-serif;
-  line-height:1.6;
-}
+      <section class="section featuregrid">
+        <div class="feature"><i class="fa-solid fa-circle-info"></i><h3>About Our Platform</h3><p>Global Visa &amp; Jobs is an independent information website sharing job-search resources and general guidance for people exploring work opportunities abroad.</p></div>
+        <div class="feature dark"><i class="fa-solid fa-shield-halved"></i><h3>Apply Carefully</h3><p>Check employers, contracts, visa rules and fees through official sources. We do not guarantee jobs, visas or recruitment outcomes.</p></div>
+        <div class="feature"><i class="fa-solid fa-book-open"></i><h3>Practical Guidance</h3><p>Find useful starting points for CV preparation, job applications, country research and interview preparation.</p></div>
+      </section>
 
-a {
-  text-decoration:none;
-  color:inherit;
-}
+      <section class="section"><div class="sectionhead"><div><h2><i class="fa-regular fa-newspaper"></i> Latest Career Resources</h2><p>Useful topics to help you plan your next step.</p></div></div>
+        <div class="latest">
+          <div class="latestitem"><div class="latesticon"><i class="fa-solid fa-passport"></i></div><div><h3>How to Research a Work Visa</h3><p>Use official immigration sources first.</p></div></div>
+          <div class="latestitem"><div class="latesticon"><i class="fa-solid fa-file-lines"></i></div><div><h3>Build an International CV</h3><p>Present experience and skills clearly.</p></div></div>
+          <div class="latestitem"><div class="latesticon"><i class="fa-solid fa-user-shield"></i></div><div><h3>Recognise Recruitment Scams</h3><p>Verify offers before sending money.</p></div></div>
+        </div>
+      </section>
 
-header {
-  position:sticky;
-  top:0;
-  z-index:10;
-  background:#080f20f2;
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(12px);
-}
+      <section class="section newsletter"><div><h2>Stay informed about global opportunities</h2><p>Subscribe to receive updates when new resources are published.</p></div><form onsubmit="subscribe(event)"><input type="email" id="newsletterEmail" placeholder="Your email address" required><button class="btn btn-red">Subscribe</button></form></section>
+    </section>
 
-.nav {
-  max-width:1150px;
-  margin:auto;
-  padding:16px 20px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-}
+    <section id="article" class="page view"><button class="back" onclick="showPage('home')"><i class="fa-solid fa-arrow-left"></i> Back to Home</button><div id="articleContent"></div><div class="adslot"><div><strong>ADVERTISEMENT</strong>Adsterra in-article ad placement — paste your approved ad code here</div></div><div class="notice"><strong>Important:</strong> This website provides general information, not legal or immigration advice. Always confirm current rules with the relevant government authority or a qualified professional.</div></section>
 
-.logo {
-  font-size:23px;
-  font-weight:800;
-  color:var(--blue);
-}
+    <section id="jobs" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>International Job Guides</h1><p>Explore job-search guidance by country and occupation. A guide is not a job vacancy or a promise of recruitment.</p><div class="grid">
+      <article class="card"><div class="cardvisual italy"><i class="fa-solid fa-truck-fast"></i></div><div class="cardbody"><h3>Italy Driver Jobs</h3><p>Work authorisation, licence and employer research.</p><button class="btn btn-blue" onclick="openArticle('italy')">Open Guide</button></div></article>
+      <article class="card"><div class="cardvisual uk"><i class="fa-solid fa-truck"></i></div><div class="cardbody"><h3>UK HGV Jobs</h3><p>Licence, qualification and visa-route checks.</p><button class="btn btn-blue" onclick="openArticle('uk')">Open Guide</button></div></article>
+      <article class="card"><div class="cardvisual germany"><i class="fa-solid fa-warehouse"></i></div><div class="cardbody"><h3>Germany Logistics Jobs</h3><p>Recognition, language and work-permit research.</p><button class="btn btn-blue" onclick="openArticle('germany')">Open Guide</button></div></article>
+    </div></section>
 
-.nav-links {
-  display:flex;
-  gap:20px;
-  flex-wrap:wrap;
-  color:var(--muted);
-  font-size:14px;
-}
+    <section id="visaguide" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Work Visa Guides</h1><p>Visa rules depend on nationality, occupation, employer, salary, qualifications and the date of application. Never rely on an old social-media post or an agent's verbal promise.</p><h2>Before you apply</h2><ul><li>Check the official immigration website for the destination country.</li><li>Confirm whether the employer can legally hire a worker from overseas.</li><li>Check the exact visa category and whether your occupation is eligible.</li><li>Read the employment contract, salary, hours, accommodation and deductions.</li><li>Keep copies of forms, receipts and all written communications.</li></ul><div class="notice">A job offer alone does not automatically grant a visa or permission to work.</div><h2>Official information sources</h2><ul><li><a href="https://europa.eu/youreurope/citizens/work/index_en.htm" target="_blank" rel="noopener">Your Europe — working in the EU</a></li><li><a href="https://www.gov.uk/government/organisations/uk-visas-and-immigration" target="_blank" rel="noopener">UK Visas and Immigration</a></li><li><a href="https://www.make-it-in-germany.com/en/" target="_blank" rel="noopener">Make it in Germany — official portal</a></li><li><a href="https://vistoperitalia.esteri.it/" target="_blank" rel="noopener">Italy Visa for Italy — official portal</a></li></ul></section>
 
-.nav-links a:hover { color:var(--blue); }
+    <section id="countries" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Explore Countries</h1><p>Choose a destination to begin researching job markets and official work-permit requirements.</p><div class="grid">
+      <article class="card"><div class="cardvisual italy">🇮🇹</div><div class="cardbody"><h3>Italy</h3><p>Research work authorisation, employer requirements and licence rules.</p><button class="btn btn-blue" onclick="openArticle('italy')">Explore Italy</button></div></article>
+      <article class="card"><div class="cardvisual uk">🇬🇧</div><div class="cardbody"><h3>United Kingdom</h3><p>Check current eligible occupations and sponsor requirements.</p><button class="btn btn-blue" onclick="openArticle('uk')">Explore UK</button></div></article>
+      <article class="card"><div class="cardvisual germany">🇩🇪</div><div class="cardbody"><h3>Germany</h3><p>Review professional driver qualification and immigration pathways.</p><button class="btn btn-blue" onclick="openArticle('germany')">Explore Germany</button></div></article>
+      <article class="card"><div class="cardvisual"><i class="fa-solid fa-earth-americas"></i></div><div class="cardbody"><h3>Other destinations</h3><p>Always begin with the official immigration website of the country.</p><button class="btn btn-blue" onclick="showPage('visaguide')">Visa research tips</button></div></article>
+    </div></section>
 
-.hero {
-  max-width:1100px;
-  margin:35px auto;
-  padding:65px 20px;
-  text-align:center;
-  background:linear-gradient(135deg,#142c4d,#10213b,#11172c);
-  border:1px solid var(--border);
-  border-radius:22px;
-}
+    <section id="career" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Career Tips</h1><h2>Prepare a professional CV</h2><ul><li>Use a clear, consistent format and truthful employment dates.</li><li>List driving licence categories exactly as shown on your licence.</li><li>Describe vehicle types, routes, duties and relevant experience.</li><li>Include language skills and contact details that you can access.</li><li>Do not claim qualifications, licences or experience you do not have.</li></ul><h2>Check a job offer carefully</h2><ul><li>Find the employer's official website and independently verify contact details.</li><li>Ask for a written contract and a clear job description.</li><li>Check salary before and after tax, working hours, overtime and deductions.</li><li>Never send money to a personal account for a guaranteed job or visa.</li><li>Do not hand over your passport to an unverified recruiter.</li></ul><h2>Prepare for an interview</h2><p>Practise explaining your experience, safety awareness, work history and availability. Answer honestly and ask questions about the vehicle, route, schedule and employment terms.</p></section>
 
-.tag {
-  display:inline-block;
-  padding:6px 14px;
-  border-radius:30px;
-  background:#123453;
-  color:var(--blue);
-  font-size:13px;
-  margin-bottom:18px;
-}
+    <section id="about" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>About Global Visa &amp; Jobs</h1><p><strong>Global Visa &amp; Jobs</strong> is an independent informational website designed to help readers research international job opportunities, work visa information and career preparation.</p><h2>Our purpose</h2><p>We aim to make complex job-search topics easier to understand by sharing practical checklists, country research starting points and links to official resources.</p><h2>Our standards</h2><ul><li>We encourage readers to verify important information through official sources.</li><li>We do not sell visas, issue work permits or guarantee employment.</li><li>We aim to correct outdated information when identified.</li><li>Advertising, if displayed, does not represent an endorsement of an advertiser or its claims.</li></ul></section>
 
-.hero h1 {
-  font-size:clamp(30px,5vw,48px);
-  line-height:1.2;
-  margin-bottom:18px;
-}
+    <section id="contact" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Contact Us</h1><p>For website feedback, corrections or general enquiries, use the contact form below. Do not send passport scans, bank details or other sensitive documents through this form.</p><form onsubmit="contactSubmit(event)" class="contactform"><p><label>Your name<br><input id="contactName" required style="width:100%;padding:12px;border:1px solid #cbd8e8;border-radius:8px"></label></p><p><label>Your email<br><input id="contactEmail" type="email" required style="width:100%;padding:12px;border:1px solid #cbd8e8;border-radius:8px"></label></p><p><label>Message<br><textarea id="contactMessage" required rows="5" style="width:100%;padding:12px;border:1px solid #cbd8e8;border-radius:8px"></textarea></label></p><button class="btn btn-blue">Prepare Email</button><p id="contactStatus" class="articlemeta">This form opens your email app; it does not send data to a server.</p></form></section>
 
-.hero h1 span { color:var(--blue); }
+    <section id="privacy" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Privacy Policy</h1><p>This sample policy explains the general approach of this informational website. Update it to accurately describe the services, analytics, cookies and advertising actually enabled on your site before publication.</p><h2>Information you provide</h2><p>If you contact us by email, the information you include may be used to respond to your enquiry. Do not send sensitive identity or financial information unless it is specifically required through a secure and appropriate channel.</p><h2>Cookies and advertising</h2><p>Third-party advertising providers, including Adsterra if you choose to install its code, may use cookies or similar technologies subject to their own policies and applicable law. Review the provider's current documentation and configure any required consent notice.</p><h2>External websites</h2><p>Our pages may link to external websites. We do not control their privacy practices or content. Review their policies before sharing information.</p><h2>Contact</h2><p>For privacy questions, use the Contact Us page.</p></section>
 
-.hero p {
-  max-width:650px;
-  margin:auto;
-  color:var(--muted);
-  font-size:16px;
-}
+    <section id="terms" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Terms & Conditions</h1><p>By using this website, you agree to use its content for lawful informational purposes. Content may be updated, corrected or removed without notice.</p><h2>No professional advice</h2><p>Information on this website is general information only and is not legal, immigration, financial or recruitment advice. Seek advice from the relevant authority or a qualified professional for your circumstances.</p><h2>No guarantee</h2><p>We do not guarantee job availability, employer responses, visa approval, salary, processing times or recruitment outcomes.</p><h2>External links and advertising</h2><p>Links and advertisements are provided for convenience. Their presence is not a guarantee or endorsement. Verify any offer independently.</p></section>
 
-.btn {
-  display:inline-block;
-  border:none;
-  padding:11px 18px;
-  border-radius:9px;
-  font-size:14px;
-  font-weight:bold;
-  cursor:pointer;
-  margin-top:12px;
-}
+    <section id="disclaimer" class="page view"><button class="back" onclick="showPage('home')">← Back to Home</button><h1>Disclaimer</h1><p>Global Visa &amp; Jobs is an independent information platform. We are not a government agency, embassy, immigration authority, recruitment agency or visa-processing office.</p><p>All visa and employment requirements can change. Information may be incomplete or become outdated. Always check the relevant official government source and confirm an employer's legitimacy before taking action.</p><p>We are not responsible for losses arising from decisions made solely on the basis of website content, third-party advertisements or external links.</p></section>
+  </main>
 
-.primary {
-  background:var(--blue);
-  color:#062039;
-}
+  <footer><div class="wrap">
+    <div class="footergrid">
+      <div><div class="footerbrand">Global <span>Visa and Job</span></div><p>Dream Abroad • Work Globally • Build a Better Future</p><p>Independent information and career resources for people exploring international work opportunities.</p></div>
+      <div><h3>Explore</h3><a href="#" onclick="showPage('home');return false">Home</a><a href="#" onclick="showPage('jobs');return false">International Jobs</a><a href="#" onclick="showPage('visaguide');return false">Visa Guides</a><a href="#" onclick="showPage('countries');return false">Countries</a></div>
+      <div><h3>Information</h3><a href="#" onclick="showPage('about');return false">About Us</a><a href="#" onclick="showPage('career');return false">Career Tips</a><a href="#" onclick="showPage('privacy');return false">Privacy Policy</a><a href="#" onclick="showPage('terms');return false">Terms & Conditions</a><a href="#" onclick="showPage('disclaimer');return false">Disclaimer</a></div>
+      <div><h3>Get in touch</h3><a href="#" onclick="showPage('contact');return false">Contact Us</a><p>Follow our official social pages when available.</p></div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Global Visa &amp; Jobs. All rights reserved. • Informational website only.</div>
+  </div></footer>
 
-.green {
-  background:var(--green);
-  color:#052c20;
-}
+  <script>
+    const articleData={
+      italy:{tag:"ITALY WORK GUIDE",title:"Driver Jobs in Italy: Work Authorisation, Licence & Application Guide",intro:"If you are considering a driving or logistics job in Italy, research the employer, the correct work authorisation route and the licence requirements before applying.",sections:[["1. Check the work authorisation route","For many non-EU workers, the employer must follow the applicable Italian immigration and work-authorisation process. Quotas and eligible job categories can change. Check current Decreto Flussi information through official Italian government sources. A job offer by itself is not a visa."],["2. Understand driving licence requirements","Commercial driving may require an appropriate licence category and professional qualifications. A foreign licence may not automatically allow you to work as a professional driver in Italy. Confirm recognition, conversion, Code 95 or other applicable requirements with the competent authority."],["3. Prepare your application","Prepare a truthful CV, passport when available, licence details, employment history, references and any required translations or certificates. Do not pay an agent for a guaranteed visa."],["4. Verify the employer","Check the company's legal identity, official contact details, written contract, salary, working hours, accommodation and deductions. Confirm the process independently before sending money or documents."]],official:"https://vistoperitalia.esteri.it/"},
+      uk:{tag:"UNITED KINGDOM WORK GUIDE",title:"UK HGV & Driver Jobs: Licence, Sponsorship and Work Route Checks",intro:"Before pursuing a UK driving vacancy from overseas, confirm that the occupation and proposed visa route are currently eligible. Rules and occupation lists can change.",sections:[["1. Check visa eligibility first","Do not assume that every truck-driver vacancy qualifies for a UK work visa. Check the current Skilled Worker occupation rules, salary requirements and sponsor requirements on GOV.UK before applying."],["2. Check professional driving requirements","HGV work may require the correct UK licence entitlement and Driver Certificate of Professional Competence (CPC). Ask the employer which qualifications are required and whether any lawful training or conversion route is available."],["3. Verify the sponsor and vacancy","Use the official register of licensed sponsors and contact the employer through details independently found on its official website. A Certificate of Sponsorship is not a visa approval."],["4. Prepare a clear CV","List your licence categories, driving experience, vehicle types, safety record and language ability accurately. Never claim a UK licence or qualification you do not hold."]],official:"https://www.gov.uk/government/organisations/uk-visas-and-immigration"},
+      germany:{tag:"GERMANY WORK GUIDE",title:"Driver & Logistics Jobs in Germany: Qualifications and Work Permit Research",intro:"Germany has specific requirements for professional driving, recognition of qualifications and employment of non-EU nationals. Research each requirement before accepting a job.",sections:[["1. Find a genuine employer","Search established transport and logistics companies and verify vacancies on their official careers pages. Request a written job description and contract."],["2. Check licence and professional qualification rules","Professional drivers may need a suitable driving licence category and recognised professional driver qualification. Ask the competent German authority and employer how a foreign licence can be recognised or converted."],["3. Confirm the immigration pathway","The correct residence title depends on your circumstances and the role. Check the official Make it in Germany portal and the German mission responsible for your place of residence."],["4. Review the contract","Confirm gross salary, deductions, working hours, overtime, accommodation and insurance arrangements in writing before making a decision."]],official:"https://www.make-it-in-germany.com/en/"},
+      tips:{tag:"CAREER & SAFETY GUIDE",title:"Prepare a Professional CV and Avoid Overseas Job Scams",intro:"A clear CV and careful employer checks can help you apply more confidently and reduce the risk of recruitment fraud.",sections:[["1. Build a clear CV","Use a simple professional layout. Include accurate contact details, work dates, job duties, driving licence categories, vehicle experience, language skills and references where appropriate."],["2. Keep documents ready","Prepare clear copies of relevant documents when requested through a verified channel. Do not send original passports or sensitive documents to unknown people."],["3. Check every offer","Verify the employer's legal name, official website, business address and vacancy. Request a written contract and independently confirm visa procedures."],["4. Watch for warning signs","Be cautious about guaranteed visas, unusually high salaries, pressure to pay immediately, personal bank accounts, fake embassy letters and interviews conducted only through messaging apps."],["5. Use official sources","Immigration rules change. Check the destination country's official immigration portal before paying fees, resigning from a job or travelling."]],official:"https://europa.eu/youreurope/citizens/work/index_en.htm"}
+    };
+    function hideViews(){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.querySelectorAll('.navlink').forEach(b=>b.classList.remove('active'))}
+    function showPage(id){hideViews();const el=document.getElementById(id);if(el)el.classList.add('active');const nav=document.querySelector('[data-page="'+id+'"]');if(nav)nav.classList.add('active');document.getElementById('navMenu').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});history.replaceState(null,'','#'+id)}
+    function openArticle(key){const a=articleData[key];if(!a)return;let html='<span class="eyebrow" style="background:#eaf2fc;color:#0d55a5;border:0">'+a.tag+'</span><h1>'+a.title+'</h1><p class="articlemeta">General information • Please verify current rules with official authorities</p><p>'+a.intro+'</p>';a.sections.forEach(s=>{html+='<h2>'+s[0]+'</h2><p>'+s[1]+'</p>'});html+='<h2>Official information</h2><p>For current requirements, consult the relevant official government portal: <a class="textlink" href="'+a.official+'" target="_blank" rel="noopener">Open official source <i class="fa-solid fa-arrow-up-right-from-square"></i></a>.</p>';document.getElementById('articleContent').innerHTML=html;showPage('article')}
+    function toggleMenu(){document.getElementById('navMenu').classList.toggle('open')}
+    function searchSite(e){e.preventDefault();const q=document.getElementById('searchInput').value.trim().toLowerCase();showPage('home');let count=0;document.querySelectorAll('#guideGrid .searchable').forEach(card=>{const match=!q||card.innerText.toLowerCase().includes(q)||card.dataset.search.includes(q);card.style.display=match?'flex':'none';if(match)count++});document.getElementById('noResults').style.display=count?'none':'block';document.getElementById('guideGrid').scrollIntoView({behavior:'smooth',block:'start'})}
+    function subscribe(e){e.preventDefault();alert('Thank you! The subscription form is a demo and is not connected to an email service yet.');}
+    function contactSubmit(e){e.preventDefault();const name=document.getElementById('contactName').value;const email=document.getElementById('contactEmail').value;const msg=document.getElementById('contactMessage').value;const subject=encodeURIComponent('Website enquiry - Global Visa &amp; Jobs');const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+msg);document.getElementById('contactStatus').textContent='Your email app should open with a prepared message. Add the website contact email in this code before publishing.';window.location.href='mailto:?subject='+subject+'&body='+body}
+    document.getElementById('year').textContent=new Date().getFullYear();
+    if(location.hash){const id=location.hash.slice(1);if(document.getElementById(id))showPage(id)}
+  </script>
 
-.secondary {
-  background:#263752;
-  color:white;
-}
-
-.container {
-  max-width:1100px;
-  padding:0 20px;
-  margin:35px auto;
-}
-
-.ad-box {
-  max-width:1100px;
-  min-height:60px;
-  margin:25px auto;
-  padding:10px;
-  border:1px dashed #40516c;
-  border-radius:12px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  color
+  <!-- Adsterra Social Bar / Popunder Script -->
+  <script data-cfasync="false" src="https://afders.org/1/ea91b8dc63b8006c7d6a7328142c45de"></script>
+</body>
+</html>
